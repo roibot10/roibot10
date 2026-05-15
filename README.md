@@ -64,12 +64,6 @@ Outside of development, I compose djenty music and play guitar.
 | **OVERSeeR** | Strategy simulation game — procedural 3D planet, manage civilizations without revealing your existence | React Three Fiber, Redux, Simplex Noise |
 | **Merodi** | Physics-based music composer — falling balls produce notes on a xylophone platform | Three.js, Web Audio API |
 
-### Archived
-| Project | Description | Year |
-|---|---|---|
-| **[DropZone](https://github.com/roibot10/DropZone)** | Full Battle Royale mod for GTA V — 99 AI bots, parachute drops, shrinking safe zone, custom HUD | 2020 |
-| **[PS2 Startup](https://github.com/roibot10/ps2-startup-threejs)** | WebGL recreation of the PlayStation 2 startup sequence | 2021 |
-
 ---
 
 ## Experience
